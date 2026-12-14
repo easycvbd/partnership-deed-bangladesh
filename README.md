@@ -1,51 +1,34 @@
-# Partnership Deed Bangladesh — Easy CV BD | অংশীদারি চুক্তিপত্র ফরম্যাট
+# অংশীদারি চুক্তিপত্র ফরম্যাট — Partnership Deed Bangladesh
 
-**Partnership deed/agreement format for Bangladesh businesses.** Generate a partnership deed with the Easy CV BD legal generator — partners, capital, profit share and terms — then download/print. Public demo/SEO guide only, README only, no source code. Format guide, not legal advice.
+বন্ধু বা আত্মীয় মিলে ব্যবসা শুরু করলেও মূলধন, লাভের অংশ ও দায়িত্ব লিখিত না থাকলে পরে সম্পর্কই নষ্ট হয়। Easy CV BD-এর **partnership deed generator** দিয়ে অংশীদারদের তথ্য, মূলধন ও শর্তসহ একটি গোছানো **অংশীদারি চুক্তিপত্র** তৈরি করে print করা যায়।
 
-**বাংলাদেশের ব্যবসার জন্য অংশীদারি চুক্তিপত্র ফরম্যাট।** Easy CV BD লিগ্যাল জেনারেটর দিয়ে অংশীদার, মূলধন, লাভের অংশ ও শর্তসহ অংশীদারি দলিল তৈরি করে ডাউনলোড/প্রিন্ট করুন। শুধু পাবলিক ডেমো/SEO গাইড, শুধু README, কোনো সোর্স কোড নেই। ফরম্যাট গাইড, আইনি পরামর্শ নয়।
+👉 **[অংশীদারি চুক্তিপত্র তৈরি করুন](https://easycvbd.com/legal/partnership_deed.php)** · [সব আইনি ডকুমেন্ট](https://easycvbd.com/legal/index.php)
 
-## Live generator / লাইভ জেনারেটর
+## চুক্তিতে যা যা থাকে
 
-👉 https://easycvbd.com/legal/partnership_deed.php
+- **অংশীদারদের পরিচয়** — সব অংশীদারের নাম-ঠিকানা
+- **ব্যবসার বিবরণ** — প্রতিষ্ঠানের নাম, ধরন ও ঠিকানা
+- **মূলধন (capital)** — কে কত টাকা বিনিয়োগ করছেন
+- **লাভ-ক্ষতির অংশ (profit share)** — প্রত্যেকের শতাংশ স্পষ্টভাবে
+- **দায়িত্ব ও শর্তাবলি** — কে কোন কাজ দেখবেন, সিদ্ধান্ত ও বিদায়ের নিয়ম
+- **স্বাক্ষর** — সব অংশীদারের স্বাক্ষরের জায়গা
 
-All legal tools / সব লিগ্যাল টুল: https://easycvbd.com/legal/index.php | Main site / মূল সাইট: https://easycvbd.com/
+## কীভাবে তৈরি করবেন
 
-## Features (English)
+1. Generator-এ অংশীদার ও ব্যবসার তথ্য পূরণ করুন।
+2. মূলধন ও লাভের অংশ সবাই মিলে যাচাই করুন।
+3. Download/print করে স্বাক্ষর করুন; প্রয়োজনে নোটারি/রেজিস্ট্রি সম্পন্ন করুন।
 
-- Partnership deed format for BD businesses
-- Partner, capital and profit-share sections
-- Terms and responsibilities structure
-- Print-ready generator output
+## সাধারণ প্রশ্ন
 
-## ফিচারসমূহ (বাংলা)
+**নতুন ব্যবসার জন্য কি উপযোগী?**
+হ্যাঁ, ব্যবসা শুরুর আগেই মূলধন, অংশ ও দায়িত্ব নির্ধারণ করা সবচেয়ে ভালো সময়।
 
-- BD ব্যবসার জন্য অংশীদারি চুক্তিপত্র ফরম্যাট
-- অংশীদার, মূলধন ও লাভের অংশ সেকশন
-- শর্ত ও দায়িত্বের কাঠামো
-- প্রিন্ট-রেডি জেনারেটর আউটপুট
+**অংশীদার বদলালে কী হবে?**
+শর্ত অনুযায়ী নতুন করে চুক্তি সংশোধন করতে হয়; জটিল ক্ষেত্রে আইনজীবীর পরামর্শ নিন।
 
-## How to use / কীভাবে ব্যবহার করবেন
+*এটি প্রচলিত ফরম্যাটের খসড়া, আইনি পরামর্শ নয়।*
 
-1. Open the live generator. / লাইভ জেনারেটর খুলুন।
-2. Enter partner and business details. / অংশীদার ও ব্যবসার তথ্য দিন।
-3. Download/print; notarize/register as required. / ডাউনলোড/প্রিন্ট করুন; প্রয়োজনে নোটারি/রেজিস্ট্রি করুন।
+---
 
-## Screenshot / স্ক্রিনশট
-
-Screenshot placeholder: live generator above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ জেনারেটর উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
-
-## Keywords / কিওয়ার্ড
-
-partnership deed bangladesh, partnership agreement format bd, অংশীদারি চুক্তিপত্র, পার্টনারশিপ ডিড ফরম্যাট, ব্যবসায়িক চুক্তিপত্র, easycvbd, easy cv bd
-
-## FAQ (English)
-
-**Legal advice?** No, format guide only.
-**For new businesses?** Yes, define capital, shares and duties before starting.
-**Source code?** No, README-only demo.
-
-## সাধারণ প্রশ্ন (বাংলা)
-
-**আইনি পরামর্শ কি?** না, শুধু ফরম্যাট গাইড।
-**নতুন ব্যবসার জন্য কি?** হ্যাঁ, শুরুর আগে মূলধন, অংশ ও দায়িত্ব নির্ধারণ করুন।
-**সোর্স কোড আছে কি?** না, শুধু README ডেমো।
+*Easy CV BD — আইনি ডকুমেন্ট ও career tools: [easycvbd.com](https://easycvbd.com/)*
